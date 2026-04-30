@@ -1,4 +1,4 @@
-package dev.forsythe.aimindspace.ui.theme
+package dev.forsythe.aimindspace.core.presentation.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

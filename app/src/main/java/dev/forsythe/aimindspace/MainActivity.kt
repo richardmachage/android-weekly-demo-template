@@ -5,13 +5,12 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import dev.forsythe.aimindspace.ui.theme.AiMindSpaceTheme
+import androidx.navigation.compose.rememberNavController
+import dev.forsythe.aimindspace.core.presentation.navigation.AppNavGraph
+import dev.forsythe.aimindspace.core.presentation.navigation.AppRoutes
+import dev.forsythe.aimindspace.core.presentation.theme.AiMindSpaceTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -19,9 +18,11 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             AiMindSpaceTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-
-                }
+                val navController = rememberNavController()
+                AppNavGraph(
+                        startDestination = AppRoutes.Home,
+                        navController = navController
+                )
             }
         }
     }

@@ -1,6 +1,5 @@
-package dev.forsythe.aimindspace.ui.theme
+package dev.forsythe.aimindspace.core.presentation.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
